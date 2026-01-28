@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Global design tokens and base styles for the application. */
+
+:root {
+  /* Define shared CSS variables here (colors, spacing, etc.). */
+}
+
+body {
+  /* Keep base styles minimal; extend via Tailwind utility classes. */
+}
+
