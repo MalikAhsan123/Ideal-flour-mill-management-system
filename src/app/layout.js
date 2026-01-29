@@ -1,6 +1,5 @@
-// Root application layout.
-// Add shared layout components (e.g., Navbar, Sidebar) here.
-
+// Root application layout with providers
+import { Providers } from "@/components/providers/Providers";
 import "@/styles/globals.css";
 
 export const metadata = {
@@ -11,7 +10,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   );
 }
