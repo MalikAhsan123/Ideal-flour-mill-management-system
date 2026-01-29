@@ -1,8 +1,7 @@
-// Axios hook shell.
-// Return a preconfigured Axios instance for use across the app.
+// Axios hook - returns configured axios instance
+import api from "@/services/axios.instance";
 
 export function useAxios() {
-  // Implement Axios hook logic here.
-  return null;
+  return api;
 }
 

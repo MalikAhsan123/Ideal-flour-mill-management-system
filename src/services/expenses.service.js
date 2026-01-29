@@ -1,3 +1,9 @@
-// Expenses domain HTTP service shell.
-// Implement CRUD operations for expenses entities here.
+// Expenses HTTP service - API calls for expenses operations
+import api from "./axios.instance";
+
+const expensesService = {
+  // Placeholder for expenses service methods
+};
+
+export default expensesService;
 

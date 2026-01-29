@@ -1,8 +1,12 @@
-// Dashboard page shell for high-level metrics and navigation.
+// Dashboard page (server). Auth handled by client ProtectedPageWrapper.
+import ProtectedPageWrapper from "@/components/providers/ProtectedPageWrapper";
 
 export default function DashboardPage() {
-  return <main>
-    <h1 className="text-3xl font-bold underline">Dashboard</h1>
-  </main>;
+  return (
+    <main>
+      <ProtectedPageWrapper>
+        <h1 className="text-3xl font-bold underline">Dashboard</h1>
+      </ProtectedPageWrapper>
+    </main>
+  );
 }
-

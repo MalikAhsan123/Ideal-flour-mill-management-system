@@ -1,8 +1,15 @@
-// Authentication hook shell.
-// Encapsulate authentication state selection and helpers here.
+// Authentication hook - provides auth state and helpers
+"use client";
+
+import { useSelector } from "react-redux";
 
 export function useAuth() {
-  // Implement authentication hook logic here.
-  return {};
+  const { user, token, isAuthenticated } = useSelector((state) => state.auth);
+  
+  return {
+    user,
+    token,
+    isAuthenticated,
+  };
 }
 

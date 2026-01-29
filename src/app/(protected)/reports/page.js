@@ -1,6 +1,13 @@
-// Reporting and analytics page shell.
+// Reports page (server). Auth handled by client ProtectedPageWrapper.
+import ProtectedPageWrapper from "@/components/providers/ProtectedPageWrapper";
+import Reports from "@/components/features/reports/Reports";
 
 export default function ReportsPage() {
-  return <main>{/* Reporting views go here. */}</main>;
+  return (
+    <main>
+      <ProtectedPageWrapper>
+        <Reports />
+      </ProtectedPageWrapper>
+    </main>
+  );
 }
-

@@ -1,3 +1,9 @@
-// Grinding domain HTTP service shell.
-// Implement CRUD operations for grinding entities here.
+// Grinding HTTP service - API calls for grinding operations
+import api from "./axios.instance";
+
+const grindingService = {
+  // Placeholder for grinding service methods
+};
+
+export default grindingService;
 

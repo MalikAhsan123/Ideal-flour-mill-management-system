@@ -1,3 +1,9 @@
-// Sales domain HTTP service shell.
-// Implement CRUD operations for sales entities here.
+// Sales HTTP service - API calls for sales operations
+import api from "./axios.instance";
+
+const salesService = {
+  // Placeholder for sales service methods
+};
+
+export default salesService;
 

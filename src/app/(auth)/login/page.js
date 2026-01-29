@@ -2,6 +2,6 @@
 // Implement authentication UI and logic here.
 
 export default function LoginPage() {
-  return <main>{/* Login form goes here. */}</main>;
+  return <main><h1 className="text-3xl font-bold underline">Login</h1></main>;
 }
 
